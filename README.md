@@ -50,3 +50,36 @@ telecom-customer-churn-analysis/
     ├── 02_executive_overview.png
     ├── 03_churn_drivers.png
     └── 04_segment_explorer.png
+```
+
+---
+
+## Data Source
+
+- **Dataset:** [IBM Telecommunications Industry Sample Data (Kaggle)](https://www.kaggle.com/datasets/avabang/ibm-merged-data)
+- **Original Scope:** 7,043 customer records covering demographics, subscribed services, contract details, billing, and churn status.
+- **Note:** Raw merged data is stored in `data/raw/df_merged.csv` and the transformed analytical dataset is available in `data/processed/`.
+
+---
+
+## Data Preparation & Notes
+
+- **Source Data (`data/raw/df_merged.csv`):** 7,043 customer records × 34 columns.
+- **Processed Data (`data/processed/`):** Enriched to 39 columns with helper fields such as `Tenure Band`, `Tenure Band Sort`, `Churn Flag`, `Did Refund`, `Refund Flag`, `Extra Charge Flag`, and `flag_tenure_revenue_conflict`.
+- **Renamed Column:** `Tenure` in the raw CSV is renamed to `Tenure in Months` in the processed Excel file.
+- **Null Values:** Missing values exist in `Offer` (3,877 rows) and `Internet Type` (1,526 rows), representing valid business states (no active offer / no internet service) rather than data errors.
+
+---
+
+## Documentation
+
+- **`docs/Telecom_Customer_Churn_Analysis.pptx`:** Executive presentation covering problem framing, insights, limitations, and recommendations.
+- **`docs/Dashboard_Measures_Reference.pptx`:** Technical documentation of the DAX measures and calculated columns used in Power BI.
+
+---
+
+## Tools & Technologies
+
+- **Power BI** (Data Modeling, DAX Measures, Field Parameters, Interactive Visuals)
+- **Microsoft Excel & Power Query** (Data Cleaning, Feature Engineering, Transformation)
+- **PowerPoint** (Executive Storytelling & Technical Documentation)
